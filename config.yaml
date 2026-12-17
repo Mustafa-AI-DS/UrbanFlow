@@ -1,0 +1,12 @@
+project: UrbanFlow
+initial_months: ['2024-01', '2024-02', '2024-03']
+incremental_month: '2024-04'
+weather:
+  latitude: 40.7128
+  longitude: -74.0060
+  timezone: America/New_York
+processing:
+  threads: 4
+  memory_limit: 3GB
+  sample_fraction: 0.01
+  seed: 42

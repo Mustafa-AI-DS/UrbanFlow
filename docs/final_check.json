@@ -1,0 +1,1240 @@
+{
+  "real_metrics": {
+    "accepted": 13065111,
+    "base_fares": 241655329.59972402,
+    "mean_duration_minutes": 16.378123649311373,
+    "mean_distance_miles": 4.377265012904029
+  },
+  "query_results": {
+    "01_top_pickup_zones": [
+      {
+        "borough": "Manhattan",
+        "zone_name": "Midtown Center",
+        "trips": 617184
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Upper East Side South",
+        "trips": 603960
+      },
+      {
+        "borough": "Queens",
+        "zone_name": "JFK Airport",
+        "trips": 587533
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Upper East Side North",
+        "trips": 568236
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Midtown East",
+        "trips": 455699
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Times Sq/Theatre District",
+        "trips": 448710
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Lincoln Square East",
+        "trips": 433085
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Penn Station/Madison Sq West",
+        "trips": 431172
+      },
+      {
+        "borough": "Queens",
+        "zone_name": "LaGuardia Airport",
+        "trips": 395410
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Upper West Side South",
+        "trips": 382583
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Midtown North",
+        "trips": 376625
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Murray Hill",
+        "trips": 372245
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Union Sq",
+        "trips": 350611
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "East Chelsea",
+        "trips": 345689
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Clinton East",
+        "trips": 336166
+      }
+    ],
+    "02_rain_vs_dry": [
+      {
+        "rain_group": "Rain",
+        "observed_hours": 461,
+        "trips": 2281857.0,
+        "avg_trips_per_hour": 4949.8
+      },
+      {
+        "rain_group": "Dry",
+        "observed_hours": 2382,
+        "trips": 10574176.0,
+        "avg_trips_per_hour": 4439.2
+      },
+      {
+        "rain_group": "Other precipitation",
+        "observed_hours": 60,
+        "trips": 209078.0,
+        "avg_trips_per_hour": 3484.63
+      }
+    ],
+    "03_peak_hours": [
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 0,
+        "observed_hours": 87,
+        "trips": 159960.0,
+        "avg_trips_per_hour": 1838.62
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 1,
+        "observed_hours": 87,
+        "trips": 77228.0,
+        "avg_trips_per_hour": 887.68
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 2,
+        "observed_hours": 87,
+        "trips": 44508.0,
+        "avg_trips_per_hour": 511.59
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 3,
+        "observed_hours": 87,
+        "trips": 30947.0,
+        "avg_trips_per_hour": 355.71
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 4,
+        "observed_hours": 87,
+        "trips": 33739.0,
+        "avg_trips_per_hour": 387.8
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 5,
+        "observed_hours": 87,
+        "trips": 63115.0,
+        "avg_trips_per_hour": 725.46
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 6,
+        "observed_hours": 87,
+        "trips": 154832.0,
+        "avg_trips_per_hour": 1779.68
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 7,
+        "observed_hours": 87,
+        "trips": 323044.0,
+        "avg_trips_per_hour": 3713.15
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 8,
+        "observed_hours": 87,
+        "trips": 437594.0,
+        "avg_trips_per_hour": 5029.82
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 9,
+        "observed_hours": 87,
+        "trips": 442091.0,
+        "avg_trips_per_hour": 5081.51
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 10,
+        "observed_hours": 87,
+        "trips": 437540.0,
+        "avg_trips_per_hour": 5029.2
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 11,
+        "observed_hours": 87,
+        "trips": 456610.0,
+        "avg_trips_per_hour": 5248.39
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 12,
+        "observed_hours": 87,
+        "trips": 492963.0,
+        "avg_trips_per_hour": 5666.24
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 13,
+        "observed_hours": 87,
+        "trips": 505426.0,
+        "avg_trips_per_hour": 5809.49
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 14,
+        "observed_hours": 87,
+        "trips": 553115.0,
+        "avg_trips_per_hour": 6357.64
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 15,
+        "observed_hours": 87,
+        "trips": 576498.0,
+        "avg_trips_per_hour": 6626.41
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 16,
+        "observed_hours": 87,
+        "trips": 581461.0,
+        "avg_trips_per_hour": 6683.46
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 17,
+        "observed_hours": 87,
+        "trips": 662713.0,
+        "avg_trips_per_hour": 7617.39
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 18,
+        "observed_hours": 87,
+        "trips": 711635.0,
+        "avg_trips_per_hour": 8179.71
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 19,
+        "observed_hours": 87,
+        "trips": 621350.0,
+        "avg_trips_per_hour": 7141.95
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 20,
+        "observed_hours": 87,
+        "trips": 573765.0,
+        "avg_trips_per_hour": 6595.0
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 21,
+        "observed_hours": 87,
+        "trips": 584568.0,
+        "avg_trips_per_hour": 6719.17
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 22,
+        "observed_hours": 87,
+        "trips": 524344.0,
+        "avg_trips_per_hour": 6026.94
+      },
+      {
+        "day_type": "Weekday",
+        "pickup_hour": 23,
+        "observed_hours": 87,
+        "trips": 367812.0,
+        "avg_trips_per_hour": 4227.72
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 0,
+        "observed_hours": 34,
+        "trips": 210453.0,
+        "avg_trips_per_hour": 6189.79
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 1,
+        "observed_hours": 34,
+        "trips": 168521.0,
+        "avg_trips_per_hour": 4956.5
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 2,
+        "observed_hours": 33,
+        "trips": 117495.0,
+        "avg_trips_per_hour": 3560.45
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 3,
+        "observed_hours": 34,
+        "trips": 78496.0,
+        "avg_trips_per_hour": 2308.71
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 4,
+        "observed_hours": 34,
+        "trips": 44781.0,
+        "avg_trips_per_hour": 1317.09
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 5,
+        "observed_hours": 34,
+        "trips": 19324.0,
+        "avg_trips_per_hour": 568.35
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 6,
+        "observed_hours": 34,
+        "trips": 29276.0,
+        "avg_trips_per_hour": 861.06
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 7,
+        "observed_hours": 34,
+        "trips": 43490.0,
+        "avg_trips_per_hour": 1279.12
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 8,
+        "observed_hours": 34,
+        "trips": 68745.0,
+        "avg_trips_per_hour": 2021.91
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 9,
+        "observed_hours": 34,
+        "trips": 108136.0,
+        "avg_trips_per_hour": 3180.47
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 10,
+        "observed_hours": 34,
+        "trips": 145422.0,
+        "avg_trips_per_hour": 4277.12
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 11,
+        "observed_hours": 34,
+        "trips": 173803.0,
+        "avg_trips_per_hour": 5111.85
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 12,
+        "observed_hours": 34,
+        "trips": 200531.0,
+        "avg_trips_per_hour": 5897.97
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 13,
+        "observed_hours": 34,
+        "trips": 210874.0,
+        "avg_trips_per_hour": 6202.18
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 14,
+        "observed_hours": 34,
+        "trips": 211474.0,
+        "avg_trips_per_hour": 6219.82
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 15,
+        "observed_hours": 34,
+        "trips": 211340.0,
+        "avg_trips_per_hour": 6215.88
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 16,
+        "observed_hours": 34,
+        "trips": 223278.0,
+        "avg_trips_per_hour": 6567.0
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 17,
+        "observed_hours": 34,
+        "trips": 227210.0,
+        "avg_trips_per_hour": 6682.65
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 18,
+        "observed_hours": 34,
+        "trips": 227132.0,
+        "avg_trips_per_hour": 6680.35
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 19,
+        "observed_hours": 34,
+        "trips": 210972.0,
+        "avg_trips_per_hour": 6205.06
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 20,
+        "observed_hours": 34,
+        "trips": 186330.0,
+        "avg_trips_per_hour": 5480.29
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 21,
+        "observed_hours": 34,
+        "trips": 180915.0,
+        "avg_trips_per_hour": 5321.03
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 22,
+        "observed_hours": 34,
+        "trips": 179670.0,
+        "avg_trips_per_hour": 5284.41
+      },
+      {
+        "day_type": "Weekend",
+        "pickup_hour": 23,
+        "observed_hours": 34,
+        "trips": 170585.0,
+        "avg_trips_per_hour": 5017.21
+      }
+    ],
+    "04_zone_fares": [
+      {
+        "borough": "Queens",
+        "zone_name": "JFK Airport",
+        "trips": 587533,
+        "recorded_fares": 35031268.2
+      },
+      {
+        "borough": "Queens",
+        "zone_name": "LaGuardia Airport",
+        "trips": 395410,
+        "recorded_fares": 16620641.71
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Midtown Center",
+        "trips": 617184,
+        "recorded_fares": 9675427.34
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Times Sq/Theatre District",
+        "trips": 448710,
+        "recorded_fares": 8127783.96
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Upper East Side South",
+        "trips": 603960,
+        "recorded_fares": 7599778.57
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Upper East Side North",
+        "trips": 568236,
+        "recorded_fares": 7469460.56
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Penn Station/Madison Sq West",
+        "trips": 431172,
+        "recorded_fares": 7063982.47
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Midtown East",
+        "trips": 455699,
+        "recorded_fares": 6951899.31
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Lincoln Square East",
+        "trips": 433085,
+        "recorded_fares": 5951666.43
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Midtown North",
+        "trips": 376625,
+        "recorded_fares": 5858191.14
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "East Chelsea",
+        "trips": 345689,
+        "recorded_fares": 5801971.16
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Murray Hill",
+        "trips": 372245,
+        "recorded_fares": 5708284.15
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Upper West Side South",
+        "trips": 382583,
+        "recorded_fares": 5297108.97
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Clinton East",
+        "trips": 336166,
+        "recorded_fares": 5121209.24
+      },
+      {
+        "borough": "Manhattan",
+        "zone_name": "Union Sq",
+        "trips": 350611,
+        "recorded_fares": 5005486.09
+      }
+    ],
+    "05_weather_duration": [
+      {
+        "weather_condition": "Dry",
+        "trips": 10568335,
+        "avg_duration_minutes": 16.32
+      },
+      {
+        "weather_condition": "Rain",
+        "trips": 2185247,
+        "avg_duration_minutes": 16.77
+      },
+      {
+        "weather_condition": "Snow",
+        "trips": 311529,
+        "avg_duration_minutes": 15.48
+      }
+    ],
+    "06_popular_routes": [
+      {
+        "pickup_zone": "Upper East Side South",
+        "dropoff_zone": "Upper East Side North",
+        "trips": 89057
+      },
+      {
+        "pickup_zone": "Upper East Side North",
+        "dropoff_zone": "Upper East Side South",
+        "trips": 78415
+      },
+      {
+        "pickup_zone": "Upper East Side North",
+        "dropoff_zone": "Upper East Side North",
+        "trips": 64377
+      },
+      {
+        "pickup_zone": "Upper East Side South",
+        "dropoff_zone": "Upper East Side South",
+        "trips": 60626
+      },
+      {
+        "pickup_zone": "Midtown Center",
+        "dropoff_zone": "Upper East Side South",
+        "trips": 42369
+      },
+      {
+        "pickup_zone": "Upper East Side South",
+        "dropoff_zone": "Midtown Center",
+        "trips": 36582
+      },
+      {
+        "pickup_zone": "Midtown Center",
+        "dropoff_zone": "Upper East Side North",
+        "trips": 36136
+      },
+      {
+        "pickup_zone": "Lincoln Square East",
+        "dropoff_zone": "Upper West Side South",
+        "trips": 36061
+      },
+      {
+        "pickup_zone": "Upper West Side South",
+        "dropoff_zone": "Lincoln Square East",
+        "trips": 35866
+      },
+      {
+        "pickup_zone": "Upper West Side South",
+        "dropoff_zone": "Upper West Side North",
+        "trips": 34504
+      },
+      {
+        "pickup_zone": "Upper East Side South",
+        "dropoff_zone": "Midtown East",
+        "trips": 32566
+      },
+      {
+        "pickup_zone": "Lenox Hill West",
+        "dropoff_zone": "Upper East Side North",
+        "trips": 31287
+      },
+      {
+        "pickup_zone": "Upper East Side North",
+        "dropoff_zone": "Midtown Center",
+        "trips": 29507
+      },
+      {
+        "pickup_zone": "JFK Airport",
+        "dropoff_zone": "JFK Airport",
+        "trips": 29407
+      },
+      {
+        "pickup_zone": "Upper West Side North",
+        "dropoff_zone": "Upper West Side South",
+        "trips": 28715
+      }
+    ],
+    "07_fare_per_mile": [
+      {
+        "borough": "EWR",
+        "eligible_trips": 283,
+        "fare_per_mile": 14.48
+      },
+      {
+        "borough": "Unknown",
+        "eligible_trips": 42417,
+        "fare_per_mile": 5.34
+      },
+      {
+        "borough": "Manhattan",
+        "eligible_trips": 11333489,
+        "fare_per_mile": 4.65
+      },
+      {
+        "borough": "Queens",
+        "eligible_trips": 1089926,
+        "fare_per_mile": 3.94
+      },
+      {
+        "borough": "Staten Island",
+        "eligible_trips": 266,
+        "fare_per_mile": 3.5
+      },
+      {
+        "borough": "Brooklyn",
+        "eligible_trips": 129958,
+        "fare_per_mile": 1.37
+      },
+      {
+        "borough": "Bronx",
+        "eligible_trips": 31125,
+        "fare_per_mile": 1.35
+      }
+    ],
+    "08_payment_methods": [
+      {
+        "payment_name": "Credit card",
+        "trips": 9813154,
+        "share_percent": 75.11
+      },
+      {
+        "payment_name": "Cash",
+        "trips": 1798012,
+        "share_percent": 13.76
+      },
+      {
+        "payment_name": "Flex fare",
+        "trips": 1159904,
+        "share_percent": 8.88
+      },
+      {
+        "payment_name": "Dispute",
+        "trips": 209621,
+        "share_percent": 1.6
+      },
+      {
+        "payment_name": "No charge",
+        "trips": 84420,
+        "share_percent": 0.65
+      }
+    ],
+    "09_credit_card_tips": [
+      {
+        "zone_name": "Outside of NYC",
+        "recorded_card_tips": 4181,
+        "avg_tip": 13.29
+      },
+      {
+        "zone_name": "Marine Park/Floyd Bennett Field",
+        "recorded_card_tips": 74,
+        "avg_tip": 13.11
+      },
+      {
+        "zone_name": "Newark Airport",
+        "recorded_card_tips": 1224,
+        "avg_tip": 13.08
+      },
+      {
+        "zone_name": "Bloomfield/Emerson Hill",
+        "recorded_card_tips": 11,
+        "avg_tip": 13.07
+      },
+      {
+        "zone_name": "Flushing Meadows-Corona Park",
+        "recorded_card_tips": 1274,
+        "avg_tip": 12.78
+      },
+      {
+        "zone_name": "JFK Airport",
+        "recorded_card_tips": 416416,
+        "avg_tip": 12.64
+      },
+      {
+        "zone_name": "Jamaica Bay",
+        "recorded_card_tips": 10,
+        "avg_tip": 12.13
+      },
+      {
+        "zone_name": "Astoria Park",
+        "recorded_card_tips": 22,
+        "avg_tip": 11.82
+      },
+      {
+        "zone_name": "Randalls Island",
+        "recorded_card_tips": 331,
+        "avg_tip": 11.75
+      },
+      {
+        "zone_name": "Saint Michaels Cemetery/Woodside",
+        "recorded_card_tips": 108,
+        "avg_tip": 10.46
+      },
+      {
+        "zone_name": "Forest Park/Highland Park",
+        "recorded_card_tips": 17,
+        "avg_tip": 10.41
+      },
+      {
+        "zone_name": "LaGuardia Airport",
+        "recorded_card_tips": 336137,
+        "avg_tip": 10.39
+      },
+      {
+        "zone_name": "East Elmhurst",
+        "recorded_card_tips": 43028,
+        "avg_tip": 10.1
+      },
+      {
+        "zone_name": "Baisley Park",
+        "recorded_card_tips": 3213,
+        "avg_tip": 9.4
+      },
+      {
+        "zone_name": "Long Island City/Hunters Point",
+        "recorded_card_tips": 3445,
+        "avg_tip": 8.69
+      }
+    ],
+    "10_temperature_demand": [
+      {
+        "temperature_band": "20+ C",
+        "observed_hours": 55,
+        "avg_trips_per_hour": 6482.45
+      },
+      {
+        "temperature_band": "10 to <20 C",
+        "observed_hours": 530,
+        "avg_trips_per_hour": 5743.23
+      },
+      {
+        "temperature_band": "0 to <10 C",
+        "observed_hours": 1705,
+        "avg_trips_per_hour": 4539.58
+      },
+      {
+        "temperature_band": "Below 0 C",
+        "observed_hours": 613,
+        "avg_trips_per_hour": 3139.76
+      }
+    ]
+  },
+  "diagnostics_only": {
+    "distance_over_100mi": 402,
+    "max_distance_mi": 312722.3,
+    "duration_over_240min": 7803,
+    "max_duration_min": 9767.516666666666,
+    "negative_fares": 194117
+  },
+  "real_full": {
+    "quality": {
+      "input_rows": 13069067,
+      "accepted": 13065111,
+      "quarantined": 3955,
+      "duplicates_removed": 1,
+      "mode": "full",
+      "synthetic": false,
+      "months": [
+        "2024-01",
+        "2024-02",
+        "2024-03",
+        "2024-04"
+      ],
+      "acceptance_rate": 99.9697,
+      "seconds": 0.503
+    },
+    "warehouse": {
+      "fact_rows": 13065111,
+      "expected_accepted": 13065111,
+      "weather_unmatched": 0,
+      "dimension_rows": {
+        "dim_date": 121,
+        "dim_zone": 266,
+        "dim_weather": 2904,
+        "dim_payment": 8
+      },
+      "months": [
+        "2024-01",
+        "2024-02",
+        "2024-03",
+        "2024-04"
+      ],
+      "synthetic": false
+    }
+  },
+  "real_sample": {
+    "quality": {
+      "input_rows": 130907,
+      "accepted": 130868,
+      "quarantined": 39,
+      "duplicates_removed": 0,
+      "mode": "sample",
+      "synthetic": false,
+      "months": [
+        "2024-01",
+        "2024-02",
+        "2024-03",
+        "2024-04"
+      ],
+      "acceptance_rate": 99.9702,
+      "seconds": 2.034
+    },
+    "warehouse": {
+      "fact_rows": 130868,
+      "expected_accepted": 130868,
+      "weather_unmatched": 0,
+      "dimension_rows": {
+        "dim_date": 121,
+        "dim_zone": 266,
+        "dim_weather": 2904,
+        "dim_payment": 8
+      },
+      "months": [
+        "2024-01",
+        "2024-02",
+        "2024-03",
+        "2024-04"
+      ],
+      "synthetic": false
+    }
+  },
+  "synthetic_full": {
+    "quality": {
+      "input_rows": 7227,
+      "accepted": 7206,
+      "quarantined": 18,
+      "duplicates_removed": 3,
+      "mode": "full",
+      "synthetic": true,
+      "months": [
+        "2024-01",
+        "2024-02",
+        "2024-03"
+      ],
+      "acceptance_rate": 99.7094,
+      "seconds": 0.458
+    },
+    "warehouse": {
+      "fact_rows": 7206,
+      "expected_accepted": 7206,
+      "weather_unmatched": 5,
+      "dimension_rows": {
+        "dim_date": 91,
+        "dim_zone": 5,
+        "dim_weather": 2184,
+        "dim_payment": 8
+      },
+      "months": [
+        "2024-01",
+        "2024-02",
+        "2024-03"
+      ],
+      "synthetic": true
+    }
+  },
+  "synthetic_sample": {
+    "quality": {
+      "input_rows": 51,
+      "accepted": 51,
+      "quarantined": 0,
+      "duplicates_removed": 0,
+      "mode": "sample",
+      "synthetic": true,
+      "months": [
+        "2024-01",
+        "2024-02",
+        "2024-03"
+      ],
+      "acceptance_rate": 100.0,
+      "seconds": 0.905
+    },
+    "warehouse": {
+      "fact_rows": 51,
+      "expected_accepted": 51,
+      "weather_unmatched": 0,
+      "dimension_rows": {
+        "dim_date": 91,
+        "dim_zone": 5,
+        "dim_weather": 2184,
+        "dim_payment": 8
+      },
+      "months": [
+        "2024-01",
+        "2024-02",
+        "2024-03"
+      ],
+      "synthetic": true
+    }
+  },
+  "checks": [
+    {
+      "check": "real_full observed baseline matches",
+      "passed": true,
+      "detail": "(13069067, 13065111, 3955, 1, 4, 0)"
+    },
+    {
+      "check": "real_full reconciliation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "real_full isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "real_full previous validation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "real_full fact count and unique keys",
+      "passed": true,
+      "detail": "13065111"
+    },
+    {
+      "check": "real_full FK date_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "real_full FK pickup_zone_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "real_full FK dropoff_zone_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "real_full FK weather_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "real_full FK payment_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "SQL 01_top_pickup_zones",
+      "passed": true,
+      "detail": "15 rows; CSV match=True"
+    },
+    {
+      "check": "SQL 02_rain_vs_dry",
+      "passed": true,
+      "detail": "3 rows; CSV match=True"
+    },
+    {
+      "check": "SQL 03_peak_hours",
+      "passed": true,
+      "detail": "48 rows; CSV match=True"
+    },
+    {
+      "check": "SQL 04_zone_fares",
+      "passed": true,
+      "detail": "15 rows; CSV match=True"
+    },
+    {
+      "check": "SQL 05_weather_duration",
+      "passed": true,
+      "detail": "3 rows; CSV match=True"
+    },
+    {
+      "check": "SQL 06_popular_routes",
+      "passed": true,
+      "detail": "15 rows; CSV match=True"
+    },
+    {
+      "check": "SQL 07_fare_per_mile",
+      "passed": true,
+      "detail": "7 rows; CSV match=True"
+    },
+    {
+      "check": "SQL 08_payment_methods",
+      "passed": true,
+      "detail": "5 rows; CSV match=True"
+    },
+    {
+      "check": "SQL 09_credit_card_tips",
+      "passed": true,
+      "detail": "15 rows; CSV match=True"
+    },
+    {
+      "check": "SQL 10_temperature_demand",
+      "passed": true,
+      "detail": "4 rows; CSV match=True"
+    },
+    {
+      "check": "real_sample observed baseline matches",
+      "passed": true,
+      "detail": "(130907, 130868, 39, 0, 4, 0)"
+    },
+    {
+      "check": "real_sample reconciliation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "real_sample isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "real_sample previous validation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "real_sample fact count and unique keys",
+      "passed": true,
+      "detail": "130868"
+    },
+    {
+      "check": "real_sample FK date_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "real_sample FK pickup_zone_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "real_sample FK dropoff_zone_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "real_sample FK weather_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "real_sample FK payment_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "synthetic_full observed baseline matches",
+      "passed": true,
+      "detail": "(7227, 7206, 18, 3, 3, 5)"
+    },
+    {
+      "check": "synthetic_full reconciliation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "synthetic_full isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "synthetic_full previous validation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "synthetic_full fact count and unique keys",
+      "passed": true,
+      "detail": "7206"
+    },
+    {
+      "check": "synthetic_full FK date_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "synthetic_full FK pickup_zone_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "synthetic_full FK dropoff_zone_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "synthetic_full FK weather_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "synthetic_full FK payment_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "synthetic_sample observed baseline matches",
+      "passed": true,
+      "detail": "(51, 51, 0, 0, 3, 0)"
+    },
+    {
+      "check": "synthetic_sample reconciliation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "synthetic_sample isolation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "synthetic_sample previous validation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "synthetic_sample fact count and unique keys",
+      "passed": true,
+      "detail": "51"
+    },
+    {
+      "check": "synthetic_sample FK date_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "synthetic_sample FK pickup_zone_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "synthetic_sample FK dropoff_zone_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "synthetic_sample FK weather_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "synthetic_sample FK payment_key",
+      "passed": true,
+      "detail": "0"
+    },
+    {
+      "check": "test_unit.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "test_dashboard_v2.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "V2 page Executive overview",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "V2 page Mobility explorer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "V2 page Weather intelligence",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "V2 page Data quality center",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "V2 page Pipeline & performance",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "V2 page SQL explorer",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "check": "V2 page Architecture & catalog",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "generated_utc": "2026-12-17T11:32:29.819581+00:00",
+  "all_passed": true
+}

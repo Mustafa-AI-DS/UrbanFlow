@@ -1,0 +1,15 @@
+digraph Star {
+ graph [rankdir=LR, bgcolor="#ffffff", pad=.30, nodesep=.28, ranksep=.55, fontname="DejaVu Sans", labelloc=t, label="URBANFLOW  |  STAR SCHEMA", fontsize=19, fontcolor="#133047"];
+ node [shape=record, style=filled, fontname="DejaVu Sans", fontsize=10, color="#94a3b8", fillcolor="#e0f2fe", margin=".14,.10"];
+ edge [fontname="DejaVu Sans", fontsize=9, color="#64748b", arrowsize=.7];
+ fact [fillcolor="#dcfce7", label="{fact_trips|trip_key (PK)\lsource_month\ldate_key (FK)\lpickup_zone_key (FK)\ldropoff_zone_key (FK)\lweather_key (FK)\lpayment_key (FK)\l|pickup_ts / dropoff_ts\ltrip_distance\ltrip_duration_minutes\lfare_amount / tip_amount\ltotal_amount\lpassenger_count\lDQ warning flags\l}"];
+ date [label="{dim_date|date_key (PK)\lyear / month / day\lday_name / is_weekend\l}"];
+ zone [label="{dim_zone|zone_key (PK)\lborough\lzone_name\lservice_zone\l}"];
+ weather [label="{dim_weather|weather_key (PK, UTC)\lweather_hour_local\ltemperature / precipitation\lrain / snowfall\lweather_condition\l}"];
+ payment [label="{dim_payment|payment_key (PK)\lpayment_name\l}"];
+ date -> fact [label="1 : N"];
+ zone -> fact [label="1 : N pickup"];
+ zone -> fact [label="1 : N dropoff"];
+ weather -> fact [label="1 : N"];
+ payment -> fact [label="1 : N"];
+}

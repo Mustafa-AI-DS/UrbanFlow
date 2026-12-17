@@ -1,0 +1,22 @@
+digraph UrbanFlow {
+ graph [rankdir=TB, bgcolor="#ffffff", pad="0.35", nodesep="0.30", ranksep="0.45", fontname="DejaVu Sans", label="URBANFLOW  |  LOCAL DATA ENGINEERING ARCHITECTURE", labelloc=t, fontsize=19, fontcolor="#133047"];
+ node [shape=box, style="rounded,filled", fontname="DejaVu Sans", fontsize=11, color="#94a3b8", fillcolor="#f1f5f9", margin="0.18,0.12"];
+ edge [color="#64748b", arrowsize=.7, fontname="DejaVu Sans", fontsize=9];
+ {rank=same; taxi [label="NYC TLC\nTaxi trips · Parquet"]; zones [label="NYC TLC\nTaxi zones · CSV"]; weather [label="Open-Meteo\nHourly weather · JSON"];}
+ ingest [label="01  Ingestion\nValidate files · retry · SHA-256", fillcolor="#dbeafe"];
+ raw [label="RAW  /  immutable source files", fillcolor="#fef3c7"];
+ profile [label="02  Profiling\nSchema · missing values · anomalies", fillcolor="#e0f2fe"];
+ cleanjob [label="03  DuckDB ETL\n16 quality rules · monthly partitions", fillcolor="#dbeafe"];
+ reject [label="Quarantine\nRejected + duplicate rows", fillcolor="#fee2e2"];
+ clean [label="CLEAN  /  validated Parquet", fillcolor="#e2e8f0"];
+ warehouse [label="04  Warehouse\nFact + 4 dimensions · catalog", fillcolor="#dbeafe"];
+ curated [label="CURATED  /  star schema + hourly table", fillcolor="#dcfce7"];
+ analysis [label="05  SQL Analytics\n10 business questions + aggregates", fillcolor="#dbeafe"];
+ verify [label="06  Validation\nCounts · keys · catalog · output checks", fillcolor="#e0f2fe"];
+ dashboard [label="Streamlit + Plotly\nInteractive dashboard", fillcolor="#ccfbf1"];
+ orchestration [label="Python Orchestrator\nOne command · logs · stop on failure\nOptional benchmark + micro-batch demo", fillcolor="#ede9fe"];
+ taxi -> ingest; zones -> ingest; weather -> ingest;
+ ingest -> raw -> profile -> cleanjob -> clean -> warehouse -> curated -> analysis -> verify -> dashboard;
+ cleanjob -> reject; orchestration -> ingest [style=dashed]; orchestration -> verify [style=dashed];
+ {rank=same; clean;reject;} {rank=same;orchestration;profile;}
+}
